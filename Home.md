@@ -13,7 +13,7 @@ At the moment, all components of the system are fully functional. The AddressBoo
 
 # B: JavaDoc URL
 
-Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described -- not just listed.
+[My JavaDoc Index](http://csweb01.csueastbay.edu/~su5756/Docs/)
 
 # C: UML/Design: contains the following
 ### C.1: UML Class Hierarchy Diagram
