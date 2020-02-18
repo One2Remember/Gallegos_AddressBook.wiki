@@ -7,7 +7,7 @@ At the moment, all components of the system are fully functional. The AddressBoo
 ### A.2: List of Classes
 
 * AddressBookApplication: Driver class which contains a single AddressBook as well as the main method. Contains a switch statement to process user commands handed to the AddressBookApplication from static Menu class methods.
-* AddressBook: Contains a sorted Java ArrayList of AddressEntries and performs all operations to manipulate the ArrayList. 
+* AddressBook: Contains a sorted Java ArrayList of AddressEntries and performs all operations to manipulate the ArrayList. All operations are at most O(n), where n is the number of entries in the AddressBook. The means of achieving O(n) are outlined below in 'AddressEntry' 
 * AddressEntry: Because additions are made into their sorted positions, there is no need to write any additional comparators or sorting methods for the AddressEntry class. Additions, removals, and finds are all O(n), as they simply iterate through the list once until they reach their desired position(s). At worse, they traverse the entire list of n elements a single time, giving O(n) behavior for all operations. By always keeping the list sorted, we eliminate the need for any slower O(nlogn) sorting algorithms.
 * Menu: Contains prompt methods for reading basic user input, as well as reading user commands for addition, removal, find, read from file, listing, and quitting. Also handles bad user input.
 
