@@ -48,7 +48,8 @@ At the moment, all components of the system are fully functional. The AddressBoo
 
 # E: Commit History
 
-Screen shots showing the GitHub repository commits, Show Code tree
+![Part 1](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/commit_1.PNG)
+![Part 2](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/commit_2.PNG)
 
 Section F: Demonstrate Project
 
