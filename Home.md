@@ -22,7 +22,7 @@ At the moment, all components of the system are fully functional. The AddressBoo
 
 # D: Working Screenshots 
 
-[Word Doc with Screenshot dump](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/Working.doc)
+[Word Doc with Screenshot dump (Open with MS Word!)](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/Working.doc)
 
 ### D.1: Work Instance 1
 
