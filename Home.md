@@ -24,27 +24,6 @@ At the moment, all components of the system are fully functional. The AddressBoo
 
 [Word Doc with Screenshot dump (Open with MS Word!)](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/Working.doc)
 
-### D.1: Work Instance 1
-
-![Part 1](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d1.1.PNG)
-![Part 2](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d1.2.PNG)
-
-### D.2: Work Instance 2
-
-![Part 1](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d2.1.PNG)
-![Part 2](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d2.2.PNG)
-![Part 3](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d2.3.PNG)
-
-### D.3: Work Instance 3
-
-![Part 1](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d3.1.PNG)
-![Part 2](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d3.2.PNG)
-![Part 3](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d3.3.PNG)
-
-### D.4: Work Instance 4
-
-![Part 1](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d4.1.PNG)
-![Part 2](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/d4.2.PNG)
 
 # E: Commit History
 
