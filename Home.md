@@ -25,11 +25,6 @@ At the moment, all components of the system are fully functional. The AddressBoo
 [Word Doc with Screenshot dump (Open with MS Word!)](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/Working.doc)
 
 
-# E: Commit History
-
-![Part 1](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/commit_1.PNG)
-![Part 2](https://github.com/One2Remember/Gallegos_AddressBook/blob/master/img/commit_2.PNG)
-
-Section F: Demonstrate Project
+# E: Live Demo
 
 [Link to Youtube Video](https://www.youtube.com/watch?v=wU38vKQcJeA)
